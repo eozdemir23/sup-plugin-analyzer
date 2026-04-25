@@ -1,0 +1,12 @@
+{
+  "name": "sup-plugin-analyzer",
+  "version": "1.1.0",
+  "description": "Profesyonel Proje ve Sistem Analiz Aracı",
+  "main": "index.js",
+  "type": "module",
+  "author": "eozdemir23",
+  "engines": {
+    "sup": ">=1.4.0"
+  },
+  "keywords": ["sup-plugin", "analyzer", "system"]
+}
